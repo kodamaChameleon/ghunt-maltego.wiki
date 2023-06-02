@@ -68,7 +68,7 @@ The extension is available on the following stores :\
    
  <img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/ghuntMachine_config.PNG" style="text-align: center;"> 
    
- 4) In the *Machine Editor* window, copy and paste the contents from [ghunt.msl](./machines/ghunt.msl)  
+ 4) In the *Machine Editor* window, copy and paste the contents from [ghunt.msl](https://github.com/kodamaChameleon/ghunt-maltego/tree/main/machines/ghunt.msl)  
    
 ### Demo
 
