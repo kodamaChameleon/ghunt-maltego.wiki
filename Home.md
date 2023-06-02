@@ -8,7 +8,7 @@
  - [Version](#version)
  - [Setup](#setup)
  - [Features](#features)
- - [Developer Notes](#developer_notes)
+ - [Developer Notes](#developer-notes)
  - [License](#license)
 
 ## About
