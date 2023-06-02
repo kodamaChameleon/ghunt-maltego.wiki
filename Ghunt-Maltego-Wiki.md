@@ -1,4 +1,3 @@
-## Ghunt-Maltego Wiki
 ### Maltego Transform Partner to Ghunt 
 
 [![forthebadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)
