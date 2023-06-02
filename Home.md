@@ -3,11 +3,11 @@
 
 [![forthebadge made-with-python](http://ForTheBadge.com/images/badges/made-with-python.svg)](https://www.python.org/)
 
-## About
+## 💎 About
 Per their Github page, "[Ghunt (v2)](https://github.com/mxrch/GHunt) is an offensive Google framework, designed to evolve efficiently.
 It's currently focused on OSINT, but any use related with Google is possible." Ghunt-Maltego utilizes the Ghunt python library to create Transforms in Maltego.
 
-## Version
+## 🎚️ Version
 Ghunt-Maltego releases will be versioned using dotted triples, similar to [Semantic Version](http://semver.org/). For this specific document, we will refer to the respective components of this triple as <major>.<minor>.<patch>. The version number may have additional information, such as "-alpha.1", "-beta.2" to mark alpha and beta versions for earlier access. Such releases will be considered as "pre-releases".
 
 | Version                          | Supported          | Release Date |
@@ -17,7 +17,7 @@ Ghunt-Maltego releases will be versioned using dotted triples, similar to [Seman
 
 🕰️ *Current version*
 
-## Setup
+## 🛠️ Setup
 ### Requirements
 The following versions reflect the *known working* condition in which the project was developed and does not necessarily indicate a minimum standard.
 - Maltego 4.3.0
@@ -74,7 +74,7 @@ The extension is available on the following stores :\
 
 <img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/ghunt.gif"> 
 
-## Features
+## 🧙 Features
 The following is a list of supported Ghunt data types.
    
 | Data Type       | Supported  |Entity             |
@@ -94,7 +94,7 @@ The following is a list of supported Ghunt data types.
    
 *If a Ghunt feature isn't listed here, then it's probably not currently supported by ghunt-maltego.*
 
-## Developer Notes
+## 🖥️ Developer Notes
 A spot for insight into the developer's 🧠.  
 - The geolocation accuracy of the ghuntToReviews could be improved through such tools as Google's API; however, we stuck with utilizing the geocoder package in order to keep the application totally free  
 - Cover Photos, while easy to implement, seemed mostly to be the default google cover in our (admittedly) small sampling size  
