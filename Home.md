@@ -7,6 +7,10 @@
  - [About](#about)
  - [Version](#version)
  - [Setup](#setup)
+  - [Requirements] (#requirements)
+  - [Installation] (#installation)
+  - [Local Transforms] (#local-transforms)
+  - [Demo] (#demo)
  - [Features](#features)
  - [Developer Notes](#developer-notes)
  - [License](#license)
@@ -61,7 +65,7 @@ The extension is available on the following stores :\
    
 **Warning:** 🚨🚨🚨 It is fundamentally dangerous to provide your credentials to unfamiliar applications. Best practice here would be to create a separate gmail account used solely for the purpose of ghunt.
 
-### Installing Local Transforms
+### Local Transforms
 1) In Maltego, select the Transforms tab and click *New Local Transform*  
 
 <p><img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/ghuntFromEmail_config.PNG"></p> 
