@@ -100,7 +100,7 @@ A spot for insight into the developer's 🧠.
 - Cover Photos, while easy to implement, seemed mostly to be the default google cover in our (admittedly) small sampling size  
 - Review comments are left as a dynamic property of the maltego.Company entity
 
-## License
+## 📜 License
 ![image](https://img.shields.io/badge/License-GNU%20GPL-blue)
 
 [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.fr.html)
