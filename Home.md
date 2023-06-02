@@ -17,6 +17,8 @@ Ghunt-Maltego releases will be versioned using dotted triples, similar to [Seman
 
 🕰️ *Current version*
 
+Looking for our [Security Policy](https://github.com/kodamaChameleon/ghunt-maltego/security/policy)?
+
 ## 🛠️ Setup
 ### Requirements
 The following versions reflect the *known working* condition in which the project was developed and does not necessarily indicate a minimum standard.
