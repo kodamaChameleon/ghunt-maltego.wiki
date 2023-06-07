@@ -96,7 +96,7 @@ The following is a list of supported Ghunt data types.
 | Review Location | ✅         |maltego.Location   |
 | Review Photos   | ❌         |                   |
    
-*If a Ghunt feature isn't listed here, then it's probably not currently supported by ghunt-maltego.*
+*If a Ghunt feature isn't listed here, then it's probably not currently supported by ghunt-maltego. If you would like to see it added, create a feature-enhancement request in GitHub explaining the feature desired and why it would be beneficial to the overall application.*
 
 ## 🖥️ Developer Notes
 A spot for insight into the developer's 🧠.  
