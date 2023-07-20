@@ -58,27 +58,22 @@ The extension is available on the following stores :\
 **Warning:** 🚨🚨🚨 It is fundamentally dangerous to provide your credentials to unfamiliar applications. Best practice here would be to create a separate gmail account used solely for the purpose of ghunt.
 
 ### Local Transforms
-1) In Maltego, select the Transforms tab and click *New Local Transform*  
+ 1) In Maltego, select *Import Configuration* from the top drop down menu on the *Import* tab.
 
-<p><img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/ghuntFromEmail_config.PNG"></p> 
-<p><img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/ghuntFromEmail_cmd.PNG"></p>  
-   
- 2) Repeat the same process for the second transform  
-   
- <p><img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/ghuntToReviews_config.PNG"></p>
- <p><img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/ghuntToReviews_cmd.PNG"></p> 
+ 2) Select the "Ghunt-Maltego.mtz" file generated during setup.py.
+
+  *Note*: If you need to regenerate the config file run the command `python3 project.py list` from the main repository directory. 
    
  3) If you want to combine the two transforms into an automated process, select the Machines tab and click *New Machine*  
    
  <img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/ghuntMachine_config.PNG" style="text-align: center;"> 
    
  4) In the *Machine Editor* window, copy and paste the contents from [ghunt.msl](https://github.com/kodamaChameleon/ghunt-maltego/tree/main/machines/ghunt.msl)  
-   
-### Demo
-
-<img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/ghunt.gif"> 
 
 ## 🧙 Features
+
+<img src="https://github.com/kodamaChameleon/ghunt-maltego/blob/main/img/demo.PNG"> 
+
 The following is a list of supported Ghunt data types.
    
 | Data Type       | Supported  |Entity             |
