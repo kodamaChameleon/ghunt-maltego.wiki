@@ -14,7 +14,7 @@ Ghunt-Maltego releases will be versioned using dotted triples, similar to [Seman
 
 | Version                          | Supported          | Release Date |
 |----------------------------------|--------------------|--------------|
-| Ghunt-Maltego 1.0.x              | ✅                | TBD          |
+| Ghunt-Maltego 1.0.x              | ✅                | 20 July 2023 |
 | 🕰️ Ghunt-Maltego 1.0.0-beta      | ✅                | 2 June 2023  |
 
 🕰️ *Current version*
