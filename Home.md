@@ -14,12 +14,17 @@ Ghunt-Maltego releases will be versioned using dotted triples, similar to [Seman
 
 | Version                          | Supported          | Release Date |
 |----------------------------------|--------------------|--------------|
+| 🕰️ Ghunt-Maltego 1.1.0              | ✅                | 28 July 2023 |
 | Ghunt-Maltego 1.0.1              | ✅                | 20 July 2023 |
-| 🕰️ Ghunt-Maltego 1.0.0-beta      | ✅                | 2 June 2023  |
+| Ghunt-Maltego 1.0.0-beta      | ❌                | 2 June 2023  |
 
 🕰️ *Current version*
 
 Looking for our [Security Policy](https://github.com/kodamaChameleon/ghunt-maltego/security/policy)?
+
+### Release Notes
+
+Version 1.1.0 creates the Ghunt transform set for easier location of relevant transforms.
 
 ## 🛠️ Setup
 ### Requirements
